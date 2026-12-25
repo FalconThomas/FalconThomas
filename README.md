@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi everyone, I'm FalconThomas
 
-<!--
-**FalconThomas/FalconThomas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer who is never far from board games
 
-Here are some ideas to get you started:
+**What do you do outside of code?**
+Loves baking and jazz. Collecting hobbies faster than time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a graphics programmer. Terminal dweller. Based in Utrecht, Netherlands.
+
+**What do you work with?**
+`Dart` · `Python & Django` · `SQL` · `Python, Go & Rust` · `JavaScript & React` · `Julia`.
+
+_Feel free to reach out if something here resonates._
